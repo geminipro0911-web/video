@@ -1,0 +1,8 @@
+{
+  "description": "Không gian làm video theo luồng trong repo geminipro0911-web/video: dán kịch bản chữ để tạo video hoàn chỉnh.",
+  "entry": "client/dist/index.html",
+  "name": "Xưởng video",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "xuong-video"
+}
